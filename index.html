@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Julia's UX Design Portfolio</title>
+	<link rel="stylesheet" href="css/styles.css">
+	<link rel="stylesheet" href="css/layout.css">
+	<script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+	<header class="sticky">
+
+		<!-- Global nav -->
+		<div class="global-nav theme-default">
+
+			<!-- Links to top of the home page -->
+			<a class="nav-anchor-link" href="#home">Julia Harding</a>
+
+			<!-- Anchor links to sections of the home page -->
+			<nav>
+				<ul class="nav-anchor-links">
+					<li class="nav-anchor-link-item"><a class="nav-anchor-link" href="#projects">Projects</a></li>
+					<li class="nav-anchor-link-item"><a class="nav-anchor-link" href="#experience">Experience</a></li>
+					<li class="nav-anchor-link-item"><a class="nav-anchor-link" href="#contact-me">Contact me</a></li>
+				</ul>
+			</nav>
+		</div>
+
+	</header>
+
+	<main>
+
+		<div id="home" class="first-block hero">
+
+			<div class="h1-lockup">
+				<div class="eyebrow">Hi, my name is Julia!<br>Check out my</div>
+				<h1>UX Design Portfolio</h1>
+				<p class="subtitle">I'm a graduate student pursuing a Master of Science in Human-Computer Interaction at the Rochester Institute of Technology. I'm passionate about creating accessible, thoughtful digital experiences that put users first.</p>
+			</div>
+
+			<img class="headshot" src="images/headshot2.png" alt="Headshot image of Julia">
+
+		</div>
+
+		<!-- Projects section -->
+		<div id="projects" class="regular-block">
+
+			<div class="h2-lockup">
+				<h2>Projects</h2>
+				<p class="subtitle">Here, I've highlighted two projects that best represent my approach to UX design, combining accessibility, thoughtful research, and user-centered solutions to real-world problems.</p>
+			</div>
+
+			<div class="card-group">
+
+				<div class="project-card card-2">
+					<div class="h3-lockup">
+						<h3>Designing a Learning Module for Applied Principle-Based Learning</h3>
+						<p class="subtitle">An interactive, discovery-based learning module teaching cause-and-effect principles through engaging activities, original pixel art, and interactive storytelling. Designed and prototyped in Figma.</p>
+						<div class="button-group">
+							<a class="linked-button theme-inverse" href="project-2.html">Learn more</a>
+						</div>
+					</div>
+					<img class="card-artwork" src="images/foods.png" alt="Preview of the food items used in the learning module">
+				</div>
+
+				<div class="project-card card-1">
+					<div class="h3-lockup">
+						<h3>Designing and Testing Dating App Onboarding Experiences</h3>
+						<p class="subtitle">A comparative UX study exploring how linear and tabbed onboarding experiences impact users. Through usability testing with 10 participants, we found that users preferred a linear approach.</p>
+						<div class="button-group">
+							<a class="linked-button theme-inverse" href="project-1.html">Learn more</a>
+						</div>
+					</div>
+					<img class="card-artwork" src="images/linear-preview.png" alt="Preview of the linear onboarding prototype">
+				</div>
+				
+			</div>
+
+		</div>
+
+		<!-- Experience section -->
+		<div id="experience" class="regular-block">
+
+			<div class="h2-lockup">
+				<h2>Experience</h2>
+				<p class="subtitle">I've worked as a UX Designer at Mean Guppy LLC from April 2023 to December 2025, and returned in November 2026. You can find more about my professional background on LinkedIn or explore my resume below.</p>
+				<div class="button-group">
+					<a class="linked-button theme-inverse" href="resume.html">Explore my resume</a>
+					<a class="button-icon theme-inverse" href="https://www.linkedin.com/in/julia-harding-5818161ba" target="_blank" rel="noopener noreferrer"><img class="social-icon" src="icons/linkedin.svg" alt="LinkedIn icon"></a>
+				</div>
+			</div>
+
+		</div>
+
+	</main>
+
+	<footer>
+
+		<!-- Contact me section -->
+		<div id="contact-me" class="last-block">
+
+			<div class="h2-lockup">
+				<h2>Contact me</h2>
+				<p class="subtitle">I'm always open to connecting about design opportunities, collaborations, and new experiences. I'm eager to continue growing in this field and welcome any feedback or advice. Feel free to get in touch!</p>
+			</div>
+
+			<form method="post" action="#">
+				
+				<div class="form-items-group">
+					<div class="form-item">
+						<label for="name">Your name</label>
+						<input type="text" name="name" id="name" placeholder="Jane" required>
+					</div>
+
+					<div class="form-item">
+						<label for="email">Your email address</label>
+						<input type="email" name="email" id="email" placeholder="example@email.com" required>
+					</div>
+				</div>
+
+				<div class="form-item">
+					<label for="message">Leave me a message</label>
+					<textarea name="message" id="message" placeholder="Please share your thoughts, feedback, or questions... or if you just want to reach out, let me know!" required></textarea>
+				</div>
+
+				<input class="theme-inverse" type="submit" value="Send your message">
+				
+			</form>
+
+		</div>
+
+	</footer>
+
+</body>
+
+</html>

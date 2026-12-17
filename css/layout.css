@@ -1,0 +1,495 @@
+@import './variables.css';
+
+/* ========================================
+Global
+======================================== */
+
+html {
+	/* When user selects an anchor link, the page scrolls instead of jumping to the content */
+    scroll-behavior: smooth;
+}
+
+/* Reset default styles and standardize box sizing */
+
+* {
+	margin: 0;
+	padding: 0;
+	border: none;
+	box-sizing: border-box;
+}
+
+/* Makes any container sticky at the top of the page */
+.sticky {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+
+    border-bottom: 1px solid var(--border);
+}
+
+/* Text elements cannot exceed 800px, to improve readability */
+.h1-lockup, .h2-lockup, .h3-lockup {
+	max-width: var(--text-max-width);
+}
+
+/* ========================================
+Desktop (Default)
+======================================== */
+
+body {
+	min-height: 100vh; /* Page content fills the screen */
+
+	/* Responsive desktop layout */
+	display: flex;
+	flex-direction: column;
+}
+
+/* Nav layout */
+.global-nav {
+	display: flex;
+	max-width: var(--layout-max-width);
+	margin: 0 auto;
+	justify-content: space-between;
+
+	/* It's padding.. but it aligns to the rest of the margins */
+	padding-left: var(--margin-desktop);
+	padding-right: var(--margin-desktop);
+}
+
+main, footer {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	max-width: var(--layout-max-width);
+	margin: 0 auto;
+}
+
+.first-block, .regular-block, .last-block {
+	display: flex;
+	flex-direction: column;
+	gap: var(--padding-block-desktop);
+
+	margin-left: var(--margin-desktop);
+	margin-right: var(--margin-desktop);
+}
+
+/* Space between other anchor links is 20px */
+.nav-anchor-links {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.first-block {
+	padding-top: var(--padding-block-desktop-more);
+	padding-bottom: var(--padding-block-desktop);
+}
+
+.regular-block {
+	padding-top: var(--padding-block-desktop);
+	padding-bottom: var(--padding-block-desktop);
+}
+
+.last-block {
+	padding-top: var(--padding-block-desktop);
+	padding-bottom: var(--padding-block-desktop-more);
+}
+
+/* ========================================
+Hero block
+======================================== */
+
+.hero {
+	display: grid;
+	grid-template-columns: 3fr 2fr;
+	gap: 24px;
+	align-items: center;
+}
+
+img.headshot {
+	width: 100%;
+	flex: 1;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+}
+
+img.project {
+	width: 100%;
+	flex: 1;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+}
+
+/* ========================================
+Project and prototype cards
+======================================== */
+
+.card-group {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+.project-card {
+	padding: 24px;
+	display: grid;
+	grid-template-columns: 3fr 2fr;
+	gap: 24px;
+	align-items: center;
+}
+
+img.card-artwork {
+	width: 100%;
+	flex: 1;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	display: block;
+}
+
+img.full-width-short {
+	aspect-ratio: 3 / 1;
+}
+
+.prototype-section {
+	width: 100%;
+	max-width: var(--content-max-width);
+
+	display: flex;
+	gap: 32px;
+}
+
+.prototype-card {
+	width: 100%;
+	max-width: var(--content-max-width);
+	padding: 24px;
+
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+
+	overflow: hidden;
+}
+
+/* ========================================
+Media
+======================================== */
+
+/* Full width image */
+
+img.full-width {
+	width: 100%;
+	max-width: var(--content-max-width);
+	flex: 1;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	display: block;
+}
+
+/* Video */
+
+video {
+	width: 100%;
+	max-width: var(--content-max-width);
+	aspect-ratio: 9 / 5; /* Aspect ratio of the module screens */
+	object-fit: cover;
+	border-radius: 10px;
+}
+
+/* ========================================
+Button group
+======================================== */
+
+/* Buttons */
+
+.button-group {
+	margin-top: 12px;
+	display: flex;
+	flex-wrap: wrap;
+	column-gap: 16px;
+	row-gap: 12px;
+}
+
+/* ========================================
+Contact me
+======================================== */
+
+/* Forms */
+
+form {
+	width: 100%;
+	max-width: var(--content-max-width);
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.form-items-group {
+	display: flex;
+	gap: 24px;
+}
+
+.form-item {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	gap: 4px;
+}
+
+/* Ensures field width flexes properly as viewports become narrow */
+input, textarea {
+	width: 100%;
+	min-width: 0;
+	max-width: 100%;
+}
+
+/* Prevents user from adjusting the text area which can disrupt the layout */
+textarea {
+  resize: none;
+  field-sizing: content;
+  min-height: 80px;
+}
+
+/* ========================================
+Resume
+======================================== */
+
+.experience {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.name-address-time {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+ul.bullet-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+
+	padding: 20px 0px 0px 24px;
+	list-style-type: square;
+}
+
+li.bullet-list-item {
+	padding-left: 8px;
+}
+
+/* ========================================
+Accordion
+======================================== */
+
+.accordion {
+  width: 100%;
+  max-width: var(--content-max-width);
+}
+
+.accordion-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Accordion icon */
+
+.accordion-icon {
+	display: inline-flex;
+	transition: transform 0.2s ease;
+}
+
+img.icon {
+	/* Size of the icon */
+    width: 28px;
+    height: 28px;
+    display: block;
+}
+
+/* Rotate icon when accordion is open */
+
+.accordion-header[aria-expanded="true"] .accordion-icon {
+	transform: rotate(180deg);
+}
+
+.accordion-content {
+  display: none;
+}
+
+.accordion-content.active {
+  display: block;
+}
+
+/* ========================================
+Tablet
+======================================== */
+
+@media (max-width: 768px) {
+
+	/* Margin on tablet (same value as desktop, although I may adjust tablet later) */
+	.first-block, .regular-block, .last-block {
+		margin-left: var(--margin-tablet);
+		margin-right: var(--margin-tablet);
+	}
+
+	.first-block {
+		padding-top: var(--padding-block-tablet-more);
+		padding-bottom: var(--padding-block-tablet);
+	}
+
+	.regular-block {
+		padding-top: var(--padding-block-tablet);
+		padding-bottom: var(--padding-block-tablet);
+	}
+
+	.last-block {
+		padding-top: var(--padding-block-tablet);
+		padding-bottom: var(--padding-block-tablet-more);
+	}
+
+	.first-block, .regular-block, .last-block {
+		display: flex;
+		flex-direction: column;
+		gap: var(--padding-block-tablet);
+	}
+
+	/* Hero block */
+
+	.hero {
+		display: flex;
+		flex-direction: column;
+		gap: 24px;
+	}
+
+	img.headshot, img.project {
+		width: 100%;
+		/*flex: 1;*/
+		aspect-ratio: 3 / 2;
+		object-fit: cover;
+	}
+
+	.card-group, .prototype-section {
+		gap: 24px;
+	}
+
+	.project-card, .prototype-card {
+		padding: 24px;
+		gap: 20px;
+		overflow: hidden;
+	}
+
+	img.card-artwork {
+		order: -1;
+	}
+
+	.form-items-group {
+		gap: 20px;
+	}
+}
+
+/* ========================================
+Mobile
+======================================== */
+
+@media (max-width: 480px) {
+
+	/* Margin on mobile */
+	.first-block, .regular-block, .last-block {
+		margin-left: var(--margin-tablet);
+		margin-right: var(--margin-tablet);
+	}
+
+	/* Home link and other anchor links are vertically stacked now */
+	.global-nav {
+		flex-direction: column;
+		gap: 16px;
+		align-items: flex-start; /* Changes content from centered to left-aligned */
+	}
+
+	/* Space between other anchor links is reduced from 20px to 16px */
+	.nav-anchor-links {
+		gap: 16px;
+	}
+
+	.first-block {
+		padding-top: var(--padding-block-mobile-more);
+		padding-bottom: var(--padding-block-mobile);
+	}
+
+	.regular-block {
+		padding-top: var(--padding-block-mobile);
+		padding-bottom: var(--padding-block-mobile);
+	}
+
+	.last-block {
+		padding-top: var(--padding-block-mobile);
+		padding-bottom: var(--padding-block-mobile-more);
+	}
+
+	.first-block, .regular-block, .last-block {
+		display: flex;
+		flex-direction: column;
+		gap: var(--padding-block-mobile);
+	}
+
+	/* Project cards */
+
+	.card-group {
+		gap: 20px;
+	}
+
+	.prototype-section {
+		flex-direction: column;
+		gap: 20px;
+	}
+
+	.project-card {
+		display: flex;
+		flex-direction: column;
+		padding: 20px;
+		gap: 16px;
+	}
+
+	.prototype-card {
+		padding: 20px;
+		gap: 16px;
+	}
+
+	.card-artwork {
+		align-content: flex-start;
+	}
+
+	/* Form */
+
+	form {
+		padding: 20px;
+		gap: 16px;
+	}
+
+	.form-items-group {
+		flex-direction: column;
+		gap: 16px;
+	}
+
+	ul.bullet-list {
+		gap: 4px;
+
+		padding: 12px 0px 0px 16px;
+		list-style-type: square;
+	}
+
+	li.bullet-list-item {
+		padding-left: 8px;
+	}
+	
+	img.icon {
+		/* Size of the icon */
+		width: 24px;
+		height: 24px;
+	}
+
+}
